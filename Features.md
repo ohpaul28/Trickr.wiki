@@ -10,7 +10,7 @@
 * [Trickr](https://trickr.herokuapp.com/)
 
 # Feature 1 - Photos
-> * Users can:
+## Users can:
 > * Can post a photo
 > * Read which photos they have posted
 > * Update the title of their photo
