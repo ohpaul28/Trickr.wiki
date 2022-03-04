@@ -11,10 +11,10 @@
 
 # Feature 1 - Photos
 * Users can:
-* **C**an post a photo
-* **R**ead which photos they have posted
-* **U**pdate the title of their photo
-* **D**elete their photos.
+* Can post a photo
+* Read which photos they have posted
+* Update the title of their photo
+* Delete their photos.
 
 
 # Feature 2 - Comments
