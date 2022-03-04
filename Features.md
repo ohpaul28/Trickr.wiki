@@ -11,13 +11,15 @@
 
 # Feature 1 - Photos
 ## Users can:
-> * Can post a photo
-> * Read which photos they have posted
-> * Update the title of their photo
-> * Delete their photos.
+* Create a post by adding a photo
+* Read which photos they have posted
+* Update the title of their photo
+* Delete their photos.
 
 
 # Feature 2 - Comments
-* w.i.p.
-* w.i.p.
-* w.i.p.
+## Users can:
+* Create a text comment on a photo
+* Read their comment on the photo
+* Update their comment
+* Delete their comment
