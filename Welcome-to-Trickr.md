@@ -1,0 +1,1 @@
+This project is a clone of Flickr except all the images are optical illusions instead of photography.
