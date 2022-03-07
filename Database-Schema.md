@@ -9,14 +9,15 @@
 | updated_at    | datetime  | not null                  |
 
 ## `Photos`
-| column name   | data type | details                   |
-|---------------|-----------|---------------------------|
-| id            | integer   | not null, primary key     |
-| userId        | integer   | not null                  |
-| imageURL      | string    | not null                  |
-| title         | string(30)| not null                  |
-| created_at    | datetime  | not null                  |
-| updated_at    | datetime  | not null                  |
+| column name   | data type  | details                   |
+|---------------|------------|---------------------------|
+| id            | integer    | not null, primary key     |
+| userId        | integer    | not null                  |
+| imageURL      | string     | not null                  |
+| title         | string(30) | not null                  |
+| description   | string(255)|                           |
+| created_at    | datetime   | not null                  |
+| updated_at    | datetime   | not null                  |
 
 ## `Comments`
 | column name   | data type | details                   |
